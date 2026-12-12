@@ -47,4 +47,4 @@ I am an IEEE Senior Member, a Senior Editor of the International Journal of Robo
 
 ## Prospective Students
 
-We train students to develop integrated hardware and software systems, publish high-quality papers, and solve real-world problems together with our industry partners. The research topics of current students are listed on the [people page]({{ '/people/' | relative_url }}).
+We train students to develop integrated hardware and software systems, publish high-quality papers, and solve real-world problems together with our industry partners. Current members and their research topics are listed on our [lab website](https://www.roboticmanipulation.org).

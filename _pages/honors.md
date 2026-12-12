@@ -4,7 +4,7 @@ hide_header: true
 title: awards & patents
 permalink: /honors/
 nav: true
-nav_order: 4
+nav_order: 3
 ---
 
 Source: [researchmap](https://researchmap.jp/weiweiwan).

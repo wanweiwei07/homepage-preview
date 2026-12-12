@@ -5,7 +5,7 @@ title: 受賞・特許
 permalink: /ja/honors/
 lang: ja
 nav: true
-nav_order: 4
+nav_order: 3
 ---
 
 出典：[researchmap](https://researchmap.jp/weiweiwan)
