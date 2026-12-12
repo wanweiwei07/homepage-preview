@@ -24,7 +24,7 @@ latest_posts:
 
 I am an Associate Professor at the [School of Engineering Science](https://www.es.osaka-u.ac.jp/en/), [The University of Osaka](https://www.osaka-u.ac.jp/en), where I run a [robotic manipulation lab](https://www.roboticmanipulation.org) together with [Prof. Kensuke Harada](http://www.hlab.sys.es.osaka-u.ac.jp/people/harada/) and [Asst. Prof. Takuya Kiyokawa](https://takuya-ki.github.io/). My research covers learning- and planning-based motion generation, robot hand and tool design, robot sensing, human–robot interaction, and simulation, UMI, and teleoperation systems for data collection, with applications in manufacturing, lab automation, healthcare, agriculture, and mining.
 
-I am an IEEE Senior Member, an Editor of the IROS Conference Paper Review Board, and Co-Chair of the IEEE Technical Committee on Mechanisms and Manipulation. Japanese information is on my [researchmap](https://researchmap.jp/weiweiwan); videos of our robots are on my [YouTube channel](https://www.youtube.com/@WeiweiWan).
+I am an IEEE Senior Member, a Senior Editor of the International Journal of Robotics Research, an Editor of the IROS Conference Paper Review Board, and Co-Chair of the IEEE Technical Committee on Mechanisms and Manipulation. Japanese information is on my [researchmap](https://researchmap.jp/weiweiwan); videos of our robots are on my [YouTube channel](https://www.youtube.com/@WeiweiWan).
 
 ## Career
 
