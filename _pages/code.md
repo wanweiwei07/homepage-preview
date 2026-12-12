@@ -1,6 +1,7 @@
 ---
 layout: page
 title: code
+hide_header: true
 permalink: /wrs/
 nav: false
 ---

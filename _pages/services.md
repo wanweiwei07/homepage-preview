@@ -1,6 +1,7 @@
 ---
 layout: page
 title: editorials
+hide_header: true
 permalink: /services/
 nav: false
 ---

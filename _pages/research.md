@@ -1,6 +1,7 @@
 ---
 layout: page
 title: research
+hide_header: true
 permalink: /research/
 nav: true
 nav_order: 2

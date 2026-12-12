@@ -1,6 +1,7 @@
 ---
 layout: page
 title: 授業 (teaching)
+hide_header: true
 permalink: /teaching/
 nav: true
 nav_order: 4

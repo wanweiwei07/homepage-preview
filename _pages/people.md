@@ -1,6 +1,7 @@
 ---
 layout: page
 title: people
+hide_header: true
 permalink: /people/
 nav: true
 nav_order: 3

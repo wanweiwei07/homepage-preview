@@ -1,6 +1,7 @@
 ---
 layout: page
 title: resources
+hide_header: true
 permalink: /resources/
 nav: false
 ---
