@@ -2,10 +2,12 @@
 layout: page
 permalink: /publications/
 title: publications
-description: Selected publications, newest first. See <a href="https://researchmap.jp/weiweiwan">ResearchMap</a> for a full list.
+description: Selected publications, newest first.
 nav: true
 nav_order: 1
 ---
+
+For a full list, see my [ResearchMap](https://researchmap.jp/weiweiwan).
 
 {% include bib_search.liquid %}
 
