@@ -41,4 +41,4 @@ More videos are on my [YouTube channel](https://www.youtube.com/@WeiweiWan).
 
 ## Software
 
-We develop **WRS**, a robot planning and control system. See [code and tutorials]({{ '/wrs/' | relative_url }}) or [GitHub](https://github.com/wanweiwei07).
+We develop **WRS**, a robot planning and control system, available on [GitHub](https://github.com/wanweiwei07).
