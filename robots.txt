@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://wanweiwei07.github.io/homepage-preview/sitemap.xml
