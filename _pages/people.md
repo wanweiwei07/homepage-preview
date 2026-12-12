@@ -10,21 +10,21 @@ nav_order: 3
 ## Current Students
 
  * PhD candidates:
-    * [Junbo Zhang](https://wanweiwei07.github.io/people/) (Master 2021.4-2023.3, Ph.D. Candidate 2023.4-) -> Dynamic catching
-    * [Bowen Yu](https://wanweiwei07.github.io/people/) (Master 2021.4-2023.3, Ph.D. Candidate 2023.4-) -> Soft hand
-    * [Chi Yin (Jimmy) Chen](https://wanweiwei07.github.io/people/) (Master 2021.10-2023.09, Ph.D. Candidate 2023.10-) -> HRI
-    * [Liang Qin]() (Ph.D. Candidate 2024.4-) -> Lab automation (Organoid)
-    * [Jiarui Chang]() (Ph.D. Candidate 2024.10-) -> Lab automation (Agriculture)
-    * [Yu Tang]() (Master 2023.4-2025.3, Ph.D. Candidate 2025.4-) -> Visual-motor learning
+    * Junbo Zhang (Master 2021.4-2023.3, Ph.D. Candidate 2023.4-) -> Dynamic catching
+    * Bowen Yu (Master 2021.4-2023.3, Ph.D. Candidate 2023.4-) -> Soft hand
+    * Chi Yin (Jimmy) Chen (Master 2021.10-2023.09, Ph.D. Candidate 2023.10-) -> HRI
+    * Liang Qin (Ph.D. Candidate 2024.4-) -> Lab automation (Organoid)
+    * Jiarui Chang (Ph.D. Candidate 2024.10-) -> Lab automation (Agriculture)
+    * Yu Tang (Master 2023.4-2025.3, Ph.D. Candidate 2025.4-) -> Visual-motor learning
     * [Xinyi Yuan](https://yuan-xinyi.github.io/) (Ph.D. Candidate 2025.04-) -> Learning for precise manipulation
  * Master candidates:
     * [Haruto Nagai](https://n-haru0524.github.io/web/) (2025.4-) -> Dual-arm assembly
     * [Takahiro Yonemaru](https://yonemarutakahiro.github.io/yonemaru-webpage/) (2025.4-) -> Imitation learning
-    * [Ryuuta Nagahama]() (2025.4-) -> Regrasp
-    * [Doma Waki]() (2026.4-) -> Lab automation
-    * [Hinata Matsuuchi]() (2026.4-) -> Mining automation
+    * Ryuuta Nagahama (2025.4-) -> Regrasp
+    * Doma Waki (2026.4-) -> Lab automation
+    * Hinata Matsuuchi (2026.4-) -> Mining automation
  * Undergraduate students:
-    * [Kazuto Endo]() (2026.9-)
+    * Kazuto Endo (2026.9-)
  * Research students:
     * NA
  * Visiting professors:
@@ -37,10 +37,10 @@ nav_order: 3
     * [Yuan Gao](https://photon26.github.io/) (Master 2019.4-2021.3, Ph.D. 2021.4-2026.3, Tactile sensors) SAST
     * [Tatsuki Nishimura](https://tatsukinishimura.github.io/angular-mypage/) (Master 2024.4-2026.3, Mobile manipulation) Tier-4
     * [Ryousuke Nakagawa](https://nakagawa0717.github.io/homepage_1/index.html) (Master 2024.4-2026.3, Lab automation) KHI
-    * [Naoyuki Matsuyama]() (Master 2024.4-2026.3, Soft robot) Panasonic
-    * [Kosei Yamashita]() (Undergraduate 2025.4-2026.3, Picking from clutter)
-    * [Kodai Masunaga]() (Master 2023.4-2025.3, Intuitive teaching) NTT DATA
-    * [Takumi Kobayashi]() (Master 2023.4-2025.3, Cutting manipulation using RL) 
+    * Naoyuki Matsuyama (Master 2024.4-2026.3, Soft robot) Panasonic
+    * Kosei Yamashita (Undergraduate 2025.4-2026.3, Picking from clutter)
+    * Kodai Masunaga (Master 2023.4-2025.3, Intuitive teaching) NTT DATA
+    * Takumi Kobayashi (Master 2023.4-2025.3, Cutting manipulation using RL) 
     * [Hao Chen](http://chenhao.info/) (Master 2019.4-2021.3, Ph.D.2021.4-2024.3, Reinforcement Learning for TAMP) -> Fujian Agricultural and Forest University
     * [Ruishuang Liu](https://rsliu-xx.github.io/) (Ph.D. 2019.10-2023.4, 3D Robotic painting planning) -> Honda
     * Mohamed Raessa (Ph.D. 2018.4-2021.3, Drooping manipulation planning) -> Avatar-in Inc.
@@ -62,7 +62,7 @@ nav_order: 3
     * Zepei Wu (Research Student 2015.4-2016.3) -> Master student, Tokyo Metropolitan University
  * Past visiting professors
     * [Zeqing Zhang](https://benjizhang.github.io/) (2024.8-2024.10) (Postdoctoral Researcher, The University of Hong Kong)
-    * [Yanli Geng]() (2022.12.30-2023.12.27) (Associate Professor, Hebei Institute of Technology)
+    * Yanli Geng (2022.12.30-2023.12.27) (Associate Professor, Hebei Institute of Technology)
     * [Leiying He](https://www.researchgate.net/profile/Leiying-He-2) (2019.12-2020.3) (Assistant Professor, Zhejiang Sci-Tech University)
     * [Elon Rimon](https://meeng.technion.ac.il/members/elon-rimon/) (2017.3-6)  (Associate Professor, Israel Institute of Technology)
     * Jianhua Su (2017) (Associate Professor, China Academy of Sciences)

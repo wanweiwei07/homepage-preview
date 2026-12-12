@@ -9,11 +9,9 @@ children:
     permalink: /wrs/
   - title: editorials
     permalink: /services/
-  - title: resources
-    permalink: /resources/
+  - title: awards & patents
+    permalink: /honors/
   - title: divider
   - title: 原田研究室
     permalink: http://roboticmanipulation.org
 ---
-
-

@@ -1,69 +1,44 @@
 ---
 layout: page
-title: research
 hide_header: true
+title: research
 permalink: /research/
 nav: true
 nav_order: 2
+_styles: >
+  .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1.25rem; margin: 1rem 0 2rem; }
+  .video-grid a { color: inherit; text-decoration: none; }
+  .video-grid img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; }
+  .video-grid span { display: block; margin-top: 0.4rem; font-size: 0.95rem; }
 ---
 
-Some of my students worry that AI and robotics are advancing too fast, and that jobs will disappear in the future. I see it the other way around. Technology is not progressing fast enough. If it truly were, we would have already conquered disease, significantly extended human lifespan, and expanded into space. Faster progress does not eliminate jobs. Instead, it creates new possibilities and entirely new industries. Occupations like typists and telephone switchboard operators have vanished, yet countless new industries have emerged in their place. The same will continue to happen.
-With this conviction, I am actively pursuing the integration of AI and robotics. The arrival of AI has dramatically enhanced our ability to work with complex systems. Looking ahead, I believe the following directions are particularly important:<br>
-• System-level design and optimization that integrates multi-sensor information, robotic mechanism design, and application requirements — essentially exploring what data to use and how to use it<br>
-• Adoption of large-scale predictive models (world models)<br>
-• Norms in robot learning (or robot ethics) and self-evolution<br>
-• Constraining and refining AI outputs using conventional mathematical models<br>
+My research is on robotic manipulation: robots that touch and change the physical world. It rests on five pillars:
 
-Guided by these directions, my research rests on five pillars:<br>
-• Learning- and planning-based generation of task motions for robots<br>
-• Design of robot hands and task-specific tools<br>
-• Robot sensing, including vision, force, and tactile perception<br>
-• Mutual understanding between robots and humans<br>
-• Design of simulation, UMI, and teleoperation systems, and the data collection they enable
+- Learning- and planning-based generation of task motions for robots
+- Design of robot hands and task-specific tools
+- Robot sensing, including vision, force, and tactile perception
+- Mutual understanding between robots and humans
+- Design of simulation, UMI, and teleoperation systems, and the data collection they enable
 
-This research targets a wide range of application domains, including manufacturing, scientific research, healthcare, agriculture, and mining. Beyond these, the space industry also presents numerous scenarios where intelligent robots should take over tasks from humans. Although I have not yet worked directly in the space domain, I see tremendous potential there. If you are interested in intelligent robotics research or its applications in any field, please do not hesitate to reach out. Let us advance human society together.
+Application domains include manufacturing, scientific research, healthcare, agriculture, and mining. Current directions include system-level design that integrates multi-sensor information, mechanism design, and application requirements; large-scale predictive models (world models); norms and self-evolution in robot learning; and constraining AI outputs with conventional mathematical models.
+
+## Selected Videos
+
+<div class="video-grid">
+<a href="https://www.youtube.com/watch?v=sJ6qrl-MUqM"><img src="https://img.youtube.com/vi/sJ6qrl-MUqM/hqdefault.jpg" alt="Grasp planning" loading="lazy"><span>Grasp planning</span></a>
+<a href="https://www.youtube.com/watch?v=harO8D1glms"><img src="https://img.youtube.com/vi/harO8D1glms/hqdefault.jpg" alt="Regrasp" loading="lazy"><span>Regrasp</span></a>
+<a href="https://www.youtube.com/watch?v=CJuD6NKIzBk"><img src="https://img.youtube.com/vi/CJuD6NKIzBk/hqdefault.jpg" alt="Caging" loading="lazy"><span>Caging</span></a>
+<a href="https://www.youtube.com/watch?v=Nx1ZnXJj_8A"><img src="https://img.youtube.com/vi/Nx1ZnXJj_8A/hqdefault.jpg" alt="Contact-rich manipulation" loading="lazy"><span>Contact-rich manipulation</span></a>
+<a href="https://www.youtube.com/watch?v=389fiZn16bY"><img src="https://img.youtube.com/vi/389fiZn16bY/hqdefault.jpg" alt="Motion planning" loading="lazy"><span>Motion planning</span></a>
+<a href="https://www.youtube.com/watch?v=abkVtdJqhII"><img src="https://img.youtube.com/vi/abkVtdJqhII/hqdefault.jpg" alt="Task and motion planning" loading="lazy"><span>Task and motion planning</span></a>
+<a href="https://www.youtube.com/watch?v=uZUF4Z11vUE"><img src="https://img.youtube.com/vi/uZUF4Z11vUE/hqdefault.jpg" alt="Fixtures, grippers, and hands" loading="lazy"><span>Fixtures, grippers, and hands</span></a>
+<a href="https://www.youtube.com/watch?v=gj-vFboBwxM"><img src="https://img.youtube.com/vi/gj-vFboBwxM/hqdefault.jpg" alt="Assembly" loading="lazy"><span>Assembly</span></a>
+<a href="https://www.youtube.com/watch?v=9hI_XdLtXIk"><img src="https://img.youtube.com/vi/9hI_XdLtXIk/hqdefault.jpg" alt="Human skill transfer" loading="lazy"><span>Human skill transfer</span></a>
+<a href="https://www.youtube.com/watch?v=t_-89-N_RgM"><img src="https://img.youtube.com/vi/t_-89-N_RgM/hqdefault.jpg" alt="Human–robot collaboration" loading="lazy"><span>Human–robot collaboration</span></a>
+</div>
+
+More videos are on my [YouTube channel](https://www.youtube.com/@WeiweiWan).
 
 ## Software
-世界中はいろいろなロボットソフトが存在しています．万は2016年以来，従来のソフトの長所と短所を考え，WRSと呼ばれる新なソフトを開発始めました．現在，基礎プラットフォームとして[オーペン](https://github.com/wanweiwei07)しています．共同研究或いは協力研究などご提案下されば，個別相談させますようお願いします．ご協力どうもありがとうございます．
 
-We develop a software system called "WRS" at Osaka University. Although the goal is to be opensource, we are not openning the one under development. You may find an open-source version of the system from [my github channel](https://github.com/wanweiwei07){:target="_blank"}. For companies and other collegues who are expecting to collaborate with us, please drop by my office and talk to me.
-
-## Research Topics
-My research focus is on Robotic Manipulation, including all topics related to robots that touch and change the physical word.
- * Grasp Planning\
-   [https://www.youtube.com/watch?v=sJ6qrl-MUqM](https://www.youtube.com/watch?v=sJ6qrl-MUqM)
- * Regrasp\
-   [https://www.youtube.com/watch?v=harO8D1glms](https://www.youtube.com/watch?v=harO8D1glms)\
-   [https://www.youtube.com/watch?v=MEhagiHSjpY](https://www.youtube.com/watch?v=MEhagiHSjpY)\
-   [https://www.youtube.com/watch?v=jIiDe02Cdy0](https://www.youtube.com/watch?v=jIiDe02Cdy0)\
-   [https://www.youtube.com/watch?v=orir5XHdYko](https://www.youtube.com/watch?v=orir5XHdYko)
- * Caging\
-   [https://www.youtube.com/watch?v=CJuD6NKIzBk](https://www.youtube.com/watch?v=CJuD6NKIzBk)\
-   [https://www.youtube.com/watch?v=1Ip42wAFtKQ](https://www.youtube.com/watch?v=1Ip42wAFtKQ)\
-   [https://www.youtube.com/watch?v=ep9E8jGNOP0](https://www.youtube.com/watch?v=ep9E8jGNOP0)
- * Contact Rich Manipulation\
-   [https://www.youtube.com/watch?v=Nx1ZnXJj_8A](https://www.youtube.com/watch?v=Nx1ZnXJj_8A)
- * Motion Planning\
-   [https://www.youtube.com/watch?v=389fiZn16bY](https://www.youtube.com/watch?v=389fiZn16bY)\
-   [https://www.youtube.com/watch?v=9-TQoMbrRZQ](https://www.youtube.com/watch?v=9-TQoMbrRZQ)
- * Combined Task and Motion Planning\
-   [https://www.youtube.com/watch?v=abkVtdJqhII](https://www.youtube.com/watch?v=abkVtdJqhII)\
-   [https://www.youtube.com/watch?v=AaxNXT5DsuE](https://www.youtube.com/watch?v=AaxNXT5DsuE)
- * Fixtures, Grippers, Multifinger Hands\
-   [https://www.youtube.com/watch?v=uZUF4Z11vUE](https://www.youtube.com/watch?v=uZUF4Z11vUE)\
-   [https://www.youtube.com/watch?v=N9mZ-1_vSgs](https://www.youtube.com/watch?v=N9mZ-1_vSgs)\
-   [https://www.youtube.com/watch?v=o5b47JTD6Fs](https://www.youtube.com/watch?v=o5b47JTD6Fs)
- * Robot Vision and SLAM
- * Tactile Sensors
- * Soft Robots
- * Dynamics and Model Predictive Control
- * Assembly\
-   [https://www.youtube.com/watch?v=gj-vFboBwxM](https://www.youtube.com/watch?v=gj-vFboBwxM)\
-   [https://www.youtube.com/watch?v=dQx9OIBNdzk](https://www.youtube.com/watch?v=dQx9OIBNdzk)\
-   [https://www.youtube.com/watch?v=7ePD628eR1A](https://www.youtube.com/watch?v=7ePD628eR1A)
- * Human Skill Transfer\
-   [https://www.youtube.com/watch?v=9hI_XdLtXIk](https://www.youtube.com/watch?v=9hI_XdLtXIk)\
-   [https://www.youtube.com/watch?v=B75rBqCLYRQ](https://www.youtube.com/watch?v=B75rBqCLYRQ)
- * Human Robot Collaboration\
-   [https://www.youtube.com/watch?v=t_-89-N_RgM](https://www.youtube.com/watch?v=t_-89-N_RgM)
- * Social, Industrial, Agricultural Applications
+We develop **WRS**, a robot planning and control system. See [code and tutorials]({{ '/wrs/' | relative_url }}) or [GitHub](https://github.com/wanweiwei07).
