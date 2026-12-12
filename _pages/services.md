@@ -10,10 +10,10 @@ nav: false
 
 - IROS Conference Paper Review Board (CPRB), Editor, 2025–
 - International Journal of Robotics Research (IJRR), Senior Editor, 2023–
-- IEEE Transactions on Robotics (T-RO), 2023–2025
-- CAAI/IET Transactions on Intelligent Technology, 2019–2024
-- IEEE Transactions on Cybernetics, 2019–2022
-- IEEE Robotics and Automation Letters (RA-L), 2018–2022
+- IEEE Transactions on Robotics (T-RO), Associate Editor, 2023–2025
+- CAAI/IET Transactions on Intelligent Technology, Associate Editor, 2019–2024
+- IEEE Transactions on Cybernetics, Associate Editor, 2019–2022
+- IEEE Robotics and Automation Letters (RA-L), Associate Editor, 2018–2022
 
 ## Conference Organization
 
