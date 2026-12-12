@@ -13,7 +13,7 @@ profile:
     <p>Rm. F522, 〒560-8531</p>
     <p>大阪大学</p>
 
-selected_papers: true
+selected_papers: false
 social: true
 
 announcements:

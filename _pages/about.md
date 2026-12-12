@@ -12,7 +12,7 @@ profile:
     <p>Rm. F522, 〒560-8531</p>
     <p>The University of Osaka, Japan</p>
 
-selected_papers: true
+selected_papers: false
 social: true
 
 announcements:
